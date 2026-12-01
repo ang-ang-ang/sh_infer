@@ -1,0 +1,15 @@
+{
+  "identity": {
+    "prompt": "Open the box using both arms",
+    "max_tokens": 64,
+    "base_model": "E:\\f1_robot_demo\\artifacts\\sh_lerobot_runtime\\Wan2.2-TI2V-5B-Diffusers",
+    "recipe": "archive prompt_clean; UMT5 masked 512 tokens; valid tokens then zero-pad/truncate64"
+  },
+  "shape": [
+    1,
+    64,
+    4096
+  ],
+  "valid_tokens": 7,
+  "source": "regenerated from bundled T5; original training embedding not supplied"
+}

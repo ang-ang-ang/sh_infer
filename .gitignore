@@ -1,0 +1,8 @@
+model_weights/*
+python3.11.log.INFO.*
+__pycache__/*
+*.pyc
+runs/*
+reports/*
+sh_mcap_inference/*
+sh_lerobot/*

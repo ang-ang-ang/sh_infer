@@ -1,0 +1,1226 @@
+{
+  "created_utc": "2026-11-23T06:32:06.471956+00:00",
+  "hashes_included": true,
+  "files": [
+    {
+      "path": "ASSETS.md",
+      "bytes": 1492,
+      "sha256": "c00afb7d220525a2ffeb7009afaf525316535d6205ddd6258cd8c2660ec9d7bd"
+    },
+    {
+      "path": "DEPLOYMENT.html",
+      "bytes": 30415,
+      "sha256": "0e8fa6162a56e5276b74cc368ea4a60de9c6c001efc0892d29bd0802607371cf"
+    },
+    {
+      "path": "DEPLOYMENT.md",
+      "bytes": 22875,
+      "sha256": "501f32d20a8eaa565fbbcae23b33bcb945d68245e9d2f3635d334bb512999d09"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7708,
+      "sha256": "5bb92885eb6384d7ac3fbc2e29b3c162457a0919e7fe861f5e3e95ab58181644"
+    },
+    {
+      "path": "__init__.py",
+      "bytes": 77,
+      "sha256": "9904f573e96fb1b4ddb702879ce825ae632656ba669436b8e7198a5ee97f2f5d"
+    },
+    {
+      "path": "__main__.py",
+      "bytes": 57,
+      "sha256": "c12e3680dd3bce325896a984f9db6970d2117956d28f6ca7fb7d615c6c14af92"
+    },
+    {
+      "path": "analyze_jumps.py",
+      "bytes": 19069,
+      "sha256": "605f8654c390527d2bafcefed8ea52b762ecea8bdd339ee53c6434e21eac899c"
+    },
+    {
+      "path": "assets/data_contract/meta/info.json",
+      "bytes": 3469,
+      "sha256": "e58d8c8d2c6c3143894bf2ecde453467b0e6f22befc3fa65149d9128f89829a9"
+    },
+    {
+      "path": "assets/embedding.json",
+      "bytes": 449,
+      "sha256": "8ac94a96053bd2fd7fba0e63268ae3ef8b3a2c1589dc26f372f53fabe736c97b"
+    },
+    {
+      "path": "assets/embedding.npy",
+      "bytes": 1048704,
+      "sha256": "507aaa8e4cb073eeae7cc8f6dfba9bf645bf5c0ebebd4e6b63708f505e27473f"
+    },
+    {
+      "path": "assets/norm_stats.json",
+      "bytes": 13407,
+      "sha256": "53c067febd3ce0e93d86d1524d8a17bb8dd65d33944c8afe18a443034da48a78"
+    },
+    {
+      "path": "control.py",
+      "bytes": 11389,
+      "sha256": "5a2fdf9b7d5cc96c01ec2ef266abacd57def2ca7b281b42c43d28ad27e7819b7"
+    },
+    {
+      "path": "deploy/check_deployment.py",
+      "bytes": 4645,
+      "sha256": "3a809a06a9fcf330526b6825fd2cd1382811f420ba321da9546ced88e9c4b651"
+    },
+    {
+      "path": "deploy/export_bundle.py",
+      "bytes": 7672,
+      "sha256": "a33a5f63f6c30db5d45c92d9b16d405eb2de74bf373df890389a512bed3cae1d"
+    },
+    {
+      "path": "deploy/requirements-inference.txt",
+      "bytes": 469,
+      "sha256": "c13ce69d09c1629a996d959acdcde4975c2b624e7cde4a8ea668cb3635e88ae1"
+    },
+    {
+      "path": "deploy/requirements-offline.txt",
+      "bytes": 179,
+      "sha256": "f7c2ed7e2f034c8a5c6664336e2d367fae80747fcef05200fd9ca92e8499eeed"
+    },
+    {
+      "path": "deploy/requirements-report.txt",
+      "bytes": 120,
+      "sha256": "e38f47a5dfb00dcd6b811e0cdaabf0db6750092ecccb08def1c277fc92dd92f4"
+    },
+    {
+      "path": "docs/g2_manual_review.md",
+      "bytes": 3302,
+      "sha256": "8484041a4220e55035c4dc38bc8c3b51ec2ff4352b37340f0539ff42f9ffafd7"
+    },
+    {
+      "path": "docs/safety_rtc.md",
+      "bytes": 4007,
+      "sha256": "da94d1577d9c91b93978c5f035ddee6f2bd1a26070223e216c55af930abe4498"
+    },
+    {
+      "path": "g2_adapter.py",
+      "bytes": 15470,
+      "sha256": "4dee591a457b5dbd9165c3291941ea1a6b51fdd39faa40a84c16f2b3e1e6746f"
+    },
+    {
+      "path": "model_bridge.py",
+      "bytes": 5676,
+      "sha256": "0a8e9a024412091ec7e6da80cd5f95ac2a2100f368d264be90de7c0164ae3672"
+    },
+    {
+      "path": "model_weights/Wan2.2-TI2V-5B-Diffusers/vae/config.json",
+      "bytes": 1701,
+      "sha256": "d996c340fe9a7df5d7371f76a7d8d6956f6c98256080074d8434fa5eeac11360"
+    },
+    {
+      "path": "model_weights/Wan2.2-TI2V-5B-Diffusers/vae/diffusion_pytorch_model.safetensors",
+      "bytes": 2818777808,
+      "sha256": "62cd18f19438e35b32ac63020e2852f566e9b02f46b6cdbd87972a356e3c6f4b"
+    },
+    {
+      "path": "model_weights/sh_step20000/transformer/config.json",
+      "bytes": 637,
+      "sha256": "8ad8cadca4f41dbbe7c117b5b81efb1d082665727a118f8746508f54ed507a4f"
+    },
+    {
+      "path": "model_weights/sh_step20000/transformer/diffusion_pytorch_model.bin",
+      "bytes": 12043715283,
+      "sha256": "21cc8133e26351ec52400dfe5ef9ffd6f8d17c7dcf999d577dd3dfcba67f2edb"
+    },
+    {
+      "path": "references/python_sdk/manifest.json",
+      "bytes": 708,
+      "sha256": "f48385a742e07cbb44ee5aabc0fa83cfeb7019729ea4f33402eb370b16ea6d94"
+    },
+    {
+      "path": "references/python_sdk/move_chassis.py",
+      "bytes": 9082,
+      "sha256": "83fe6e4ce2ec585157e4612a95399eaa7e1e2b3cfcd40120130045a8b1571603"
+    },
+    {
+      "path": "references/python_sdk/robot_demo.py",
+      "bytes": 21182,
+      "sha256": "8892000d216b5fe1b44dd9727def10d66bf9eb2dfe263ce00e6b9666d577b62f"
+    },
+    {
+      "path": "references/python_sdk/servo_control.py",
+      "bytes": 2198,
+      "sha256": "a5e9b515b03709a8f97c16a9f5a101b9879489ef6877eaaa3f59f99572fecfd0"
+    },
+    {
+      "path": "reports/delay_no_blend.npz",
+      "bytes": 197244,
+      "sha256": "94dcab4629265f090cac6bc50d11875e67c0d4c549eed3f60ec039e6ccce9681"
+    },
+    {
+      "path": "reports/delay_rtc.npz",
+      "bytes": 252630,
+      "sha256": "7bc2a11f80eab33cc13baaed76f7055c49d44c8126ccb44d2ed699f3e69a86c3"
+    },
+    {
+      "path": "reports/jump_events_offline.jsonl",
+      "bytes": 30725,
+      "sha256": "d32d49f69907b98a46b6fb25ac2d267eed66b3dacdfd5647d5b595e2b1238cba"
+    },
+    {
+      "path": "reports/jump_rtc_comparison.png",
+      "bytes": 189231,
+      "sha256": "0d5f9896a5488a8b4dcba40b4fb782157b3c89ce5781079e22fd08f4ab534dbf"
+    },
+    {
+      "path": "reports/jump_rtc_metrics.json",
+      "bytes": 36520,
+      "sha256": "15419baf25707de62bb514f73f452acb515ef40973096b9be286d7ac82a7d9fe"
+    },
+    {
+      "path": "reports/jump_rtc_report.html",
+      "bytes": 9084,
+      "sha256": "e6d1e85264315efd02e8d07d92cf6e19feb67f6b2a89e5e95eff28cd3323dd62"
+    },
+    {
+      "path": "reports/jump_rtc_report.md",
+      "bytes": 7875,
+      "sha256": "940a1fea9298535b5dcc23df09947ef032530cea245b09ade165b754bad75d0a"
+    },
+    {
+      "path": "reports/validation_summary.json",
+      "bytes": 519,
+      "sha256": "6108f77180d52f88a9b53233a5d0f3ce25b605342cc73d99f66704695c2628a2"
+    },
+    {
+      "path": "reports/validation_tests.txt",
+      "bytes": 3486,
+      "sha256": "06ef306ddc3001d407f3b16ad9d5214dc961062814614d4271b836022b12f2fc"
+    },
+    {
+      "path": "reports/zero_no_blend.npz",
+      "bytes": 199092,
+      "sha256": "dc939313f8fc5bf9cdaad704ff9e0292f23478fbe89d3f1c380a10947b1903a8"
+    },
+    {
+      "path": "reports/zero_rtc.npz",
+      "bytes": 256281,
+      "sha256": "ea5dd3c240950b47702ff9d2ab9d595059aa175acc8509af791d180c34e83f95"
+    },
+    {
+      "path": "rtc.py",
+      "bytes": 4321,
+      "sha256": "20a61efd3ee857bcf8cf689cead77fbf7d0896a8e6b296acbd331807993a962b"
+    },
+    {
+      "path": "run_g2_infer.ps1",
+      "bytes": 629,
+      "sha256": "4152fff211a16e5caada7dbcc13783bbd772c33352f6a6b7252547146a958a71"
+    },
+    {
+      "path": "run_g2_infer.py",
+      "bytes": 9940,
+      "sha256": "9f993e865900eb2655560c1233bf19e93d84746e3dac56459bc5631acef534ff"
+    },
+    {
+      "path": "run_log.py",
+      "bytes": 2943,
+      "sha256": "66078187216ed28eb95d208893308004d0fd25c420f4fe1e137a6801eb7dea3b"
+    },
+    {
+      "path": "runtime/gigaworld-policy/scripts/inference_openloop.py",
+      "bytes": 62064,
+      "sha256": "7c05344e4c91cea892de400a55d5dcf9cabbce34491318c199b9f7e2610501cb"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/.dockerignore",
+      "bytes": 65,
+      "sha256": "5e74977815ae3c6dcc9519a23bb4d4e2e31be3733414c950b97016a1b49372bf"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/.gitattributes",
+      "bytes": 66,
+      "sha256": "1a1dbe176bc233b499d35a57db7513f2941c99ab9759f177830c9149be99005b"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/.gitignore",
+      "bytes": 1359,
+      "sha256": "ef3c2585efbef5e8d4b0a92b3094bf44d09ae869e2600687d09bfca2a58b1a23"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/.pre-commit-config.yaml",
+      "bytes": 1187,
+      "sha256": "cc84e89a5cb31b9a6dfc7ea15529710a2f38e12950506114feb44ba6c2495cd2"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/CODE_OF_CONDUCT.md",
+      "bytes": 5462,
+      "sha256": "ba930222871f2303150738c479561c31d9d451f25c25e80b02622df93e843232"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/CONTRIBUTING.md",
+      "bytes": 5048,
+      "sha256": "9feb7b7f043096efe221cfd9fa5243fb3fe07234397da9ace6a28d2fde02cd36"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/MANIFEST.in",
+      "bytes": 168,
+      "sha256": "68ec44d51eee9e4927c287c07d659adeff2827138dde4648487d94b1e73fb419"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/README.md",
+      "bytes": 6940,
+      "sha256": "3287e9ec3c6fc231140b1adf340a17ae51f93cd17e24601de7aba894dca7866f"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/__init__.py",
+      "bytes": 1252,
+      "sha256": "20216106e951a3909fa20bccf803bcf71d5cbf99288b9cdfa81b8bde6300adfe"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/collators/__init__.py",
+      "bytes": 46,
+      "sha256": "2860a971190ebfc04d7fe87204b50070f757863a13e1db69a51c6fadfad82e94"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/collators/default_collator.py",
+      "bytes": 2826,
+      "sha256": "e0b542119335fa562cb21c790c436ee28dd690895cbd5f502391674574220d39"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/datasets/__init__.py",
+      "bytes": 484,
+      "sha256": "b5d204f3c43e60e437624e9cda028f8b484ba050d5916e610ba91b160849fe4d"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/datasets/base_dataset.py",
+      "bytes": 8624,
+      "sha256": "8923505afb32fd1d9b94c9c4622bf8f37546d9dbb7d2aadf39e97cb2aff4b385"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/datasets/dataset.py",
+      "bytes": 17392,
+      "sha256": "9970994988e978c9a0f46a99d2cc9da8385e9cd22e4c14cbb6f16246ae2ad0bd"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/datasets/file_dataset.py",
+      "bytes": 10803,
+      "sha256": "edd0ba69a945ce8081cac0c3b1d40d7f7ca964370077798a38c30a49a8c82cf8"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/datasets/lerobot_dataset.py",
+      "bytes": 52330,
+      "sha256": "4051e4d9e52476f48536f1d7cffd2543a8305962e03e4b0ae9bc70ab76d94e84"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/datasets/lerobot_vqa_dataset.py",
+      "bytes": 21412,
+      "sha256": "9a71e31b9f421039fb42df6aaf0e0da6380925899fd1b7ba4c22490a55592164"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/datasets/lmdb_dataset.py",
+      "bytes": 9426,
+      "sha256": "b8fa78a4b84c61d736f780498cd0d8ec99f251ccd8e11b3c1cc576a0a28bd5b7"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/datasets/pkl_dataset.py",
+      "bytes": 4978,
+      "sha256": "275b7e024ebec3827a05d67a603cb7de135acc8c1118803bbdc78abe38c0ab08"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/evaluators/__init__.py",
+      "bytes": 324,
+      "sha256": "c92d608f0dc9d57161daca30a6853be522f685148ac857bca2731caf9af2de2a"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/evaluators/aesthetic_score_evaluator.py",
+      "bytes": 3940,
+      "sha256": "5bbdf1cac3b720926236822bf44de7f1b04b5aeb983f03561ee07645e5abd31c"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/evaluators/clip_score_evaluator.py",
+      "bytes": 3507,
+      "sha256": "8962ef5b68d8c4dbae22e91bd48750ce2d62fe74f633f2edd926d0e5255a0b05"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/evaluators/fid_evaluator.py",
+      "bytes": 5992,
+      "sha256": "1a42300e7cb9aaaae492c6cf8e35b4ef4e87f1ed26b102b8d2f9b50d9875c555"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/evaluators/lpips_evaluator.py",
+      "bytes": 1900,
+      "sha256": "2438f39778c4d8e29e93d598f7e0f581989b2ec1fc1cea791ac2b1ee0ccc7998"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/evaluators/map_evaluator.py",
+      "bytes": 11385,
+      "sha256": "5e2d9a36d5f19176fab0188591b53f48c6504a760ad3c208b51fa638941ab41c"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/evaluators/psnr_evaluator.py",
+      "bytes": 1294,
+      "sha256": "7c15320c03b3a920c96222381ef55b303e647c97183f86fdcd0cecc8e0701c92"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/evaluators/ssim_evaluator.py",
+      "bytes": 1594,
+      "sha256": "e3d8cb3a3d1d7f5dfbdf0e7ae3f7d33703b7d7adfcf6f23aaf5b2596dea405a6"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/samplers/__init__.py",
+      "bytes": 344,
+      "sha256": "a0b3346bdafb687d0c90bacd8c12065a42b60479870235c28c2a680310c6a948"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/samplers/aspect_ratio_sampler.py",
+      "bytes": 4947,
+      "sha256": "a4c2e6c1e99fb8146c95e6a39e68b0bf9bc5241923f25f81b64f0ce072b21a10"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/samplers/bucket_batch_sampler.py",
+      "bytes": 5588,
+      "sha256": "493829e595f3e35e5a8955db18a35a661a2dcb425f02c764d7084c4a194df342"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/samplers/bucket_sampler.py",
+      "bytes": 4002,
+      "sha256": "bf691bc92c7ba933e989868c311a4ad20497a6e3d4cbe6dd2248dbc91efe2ce4"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/samplers/default_sampler.py",
+      "bytes": 2733,
+      "sha256": "467e8493a7192f89967755b97199c649f6cc9e696dcdaac473ef72c005a19ee6"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/samplers/list_weighted_sampler.py",
+      "bytes": 10210,
+      "sha256": "46bd393dc2379ea0bd766d41b060bea54c0fb991a663d659af1a1e7c95535eef"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/samplers/special_sampler.py",
+      "bytes": 3220,
+      "sha256": "042178f504ad3cab203ff936988d22c017b6cb5dda5ad093d1da3174f2ee3b99"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/samplers/weighted_sampler.py",
+      "bytes": 4674,
+      "sha256": "37ab8b7187c0bb307fa767144139a5a68fe0515a7d7857e2fd46d66a924ba69a"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/structures/__init__.py",
+      "bytes": 411,
+      "sha256": "291b2e26e1b40566111bf3df8b7e56c8fef624d39b8c74923eb3f08084a8877f"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/structures/base_structure.py",
+      "bytes": 3628,
+      "sha256": "5240859395bab6bb958bf2a61c97572b55f2d131e2d020e00c420896a25c9f3a"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/structures/boxes.py",
+      "bytes": 4574,
+      "sha256": "411c4fb4da52b2cca37e5d7993ae9eeae15d9a8981d4b67b162d6ba4b4ed2c94"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/structures/boxes3d.py",
+      "bytes": 6139,
+      "sha256": "ac1e31cce0dcc16e8f7fb4eb098e0786080803ae10c0f680f65754bdb35d5a1a"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/structures/image.py",
+      "bytes": 685,
+      "sha256": "2897f4dce56fce2a56ebf587b47ae11bf70eeecde9a745ba2db87e07092f6419"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/structures/mode3d.py",
+      "bytes": 2779,
+      "sha256": "96805a41a63d131e624509e2b77260d7830175dfda65f2a6477f5076ff8ba131"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/structures/points.py",
+      "bytes": 2522,
+      "sha256": "41b6f6a219eb2c7d05ab55b489c4945f5b5badd824768ac89f0d426cbe227b3c"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/structures/points3d.py",
+      "bytes": 6371,
+      "sha256": "ded476d3acd5d45d73c80430e932171504ce730ac0795f27e172d828fa3c1faf"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/structures/utils/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/structures/utils/boxes3d_utils.py",
+      "bytes": 30028,
+      "sha256": "845516ea778c487c14fd7b9f1ad8bc3e64afba0773b4e19f2a6c091375501c77"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/structures/utils/boxes_utils.py",
+      "bytes": 21076,
+      "sha256": "0b31c8d6921ca85cf09ffececc6d278ab19bafeef948786f3a7dfbdeda288b9b"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/structures/utils/image_utils.py",
+      "bytes": 14083,
+      "sha256": "3fa735c7cb78eb59b38a9d733cf253d780dae8ade90d5c50093b753b3b98f5b6"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/structures/utils/points3d_utils.py",
+      "bytes": 16257,
+      "sha256": "aeecb3d3031707f74e54b31ad3488724f7860991b50b02cff3a028da7baf1ac7"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/structures/utils/points_utils.py",
+      "bytes": 5602,
+      "sha256": "43dbcdbf83fc3ce614688f56592c66da1821f9b39e94f1b9d8e11c62aa004519"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/structures/utils/video_utils.py",
+      "bytes": 3001,
+      "sha256": "3bb84dbec7e3ca61df48b0177f665680dd502570257ed73959801ac83a436f67"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/structures/video_reader.py",
+      "bytes": 7979,
+      "sha256": "00578c22837cc4c96e85cabac461081ac102a138abd1aef30f45181415d5ed62"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/transforms/__init__.py",
+      "bytes": 96,
+      "sha256": "cbeaf289ed4b7a1ff782ea42a6a4ff18a06e00abfa9abf1a0a87905d72c46f3c"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/transforms/prompt_transform.py",
+      "bytes": 21525,
+      "sha256": "3e26b2b8cc23861c0f276d106d8a3737140aeab3eeebb78c9e9d7f82f70816da"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/utils/__init__.py",
+      "bytes": 291,
+      "sha256": "da46e73dd22ca69af28872f057d782c19bb9f055024d5bab85867c921f4c47b4"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/utils/file.py",
+      "bytes": 5336,
+      "sha256": "db162404069cd274f06b98ba78e34a198c5afc59436084a24fb7a2d111fd37d2"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/utils/import_utils.py",
+      "bytes": 662,
+      "sha256": "724d917cb810f4dfc21ba99cb83c427f0ede759ef08420d2fe146de3471ebc1d"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/utils/paths.py",
+      "bytes": 340,
+      "sha256": "c6fe48d0af9e8e8fb0f96b809db161980fa6af25839ed7a5a5a4457b90ce5a7b"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/utils/time.py",
+      "bytes": 1054,
+      "sha256": "4375e7e8bd1c063349beadcaad2d1dfac0941bd55042ed5c4d413777ccf464b5"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/giga_datasets/utils/utils.py",
+      "bytes": 5333,
+      "sha256": "7c3a6f1f7c3a33bb328799e0b1ca31c6aabbcb249e401b2b4d07e52920815050"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/pyproject.toml",
+      "bytes": 94,
+      "sha256": "7f4d920bc75d4e2c9f5e73f3215b4a4bcc3f52f4f641de3a2a28d8b6b3d03b9f"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/requirements.txt",
+      "bytes": 151,
+      "sha256": "6ccb46bda78f29c3607dba692dc42b79bf718e49ec1945e0d9339c4948159581"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/scripts/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/scripts/converters/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/scripts/converters/lerobot_converter.py",
+      "bytes": 10866,
+      "sha256": "0a2bb354b62c15de8856d1a8919511938af67eb4e8dbcde39f43ab4943b93d07"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/scripts/main.py",
+      "bytes": 174,
+      "sha256": "ccd01ebcdbac045cd3cc2a5a8e389fdb9b5c51a301bcd28ad66b7d886990a1fe"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/setup.cfg",
+      "bytes": 879,
+      "sha256": "3f93e1d5c12ea3ef6d7879cdf17451759c076b467f2d3a93526191c39e69fa0c"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-datasets/setup.py",
+      "bytes": 4099,
+      "sha256": "09864b439b127045dd08bbdc4d66376fa32ecf33c883a83ef65b1967c3badd23"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-models/.dockerignore",
+      "bytes": 65,
+      "sha256": "5e74977815ae3c6dcc9519a23bb4d4e2e31be3733414c950b97016a1b49372bf"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-models/.gitattributes",
+      "bytes": 66,
+      "sha256": "1a1dbe176bc233b499d35a57db7513f2941c99ab9759f177830c9149be99005b"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-models/.gitignore",
+      "bytes": 1366,
+      "sha256": "391dbb1b0f00474dea7b767ddefb2b4fdc4cee395cf8a977f036452dae6ed485"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-models/.pre-commit-config.yaml",
+      "bytes": 1187,
+      "sha256": "cc84e89a5cb31b9a6dfc7ea15529710a2f38e12950506114feb44ba6c2495cd2"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-models/CODE_OF_CONDUCT.md",
+      "bytes": 5462,
+      "sha256": "ba930222871f2303150738c479561c31d9d451f25c25e80b02622df93e843232"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-models/CONTRIBUTING.md",
+      "bytes": 5034,
+      "sha256": "dce76f511b646356f0eebcb0f96ad0278b4801988bde58a09967ade46f570c9f"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-models/LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-models/MANIFEST.in",
+      "bytes": 167,
+      "sha256": "b6f165e247402425d6caf1079ab44f855737a55589611b60395b0f6e122305d2"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-models/README.md",
+      "bytes": 329,
+      "sha256": "f8bca67b0f18229b2a79426db9fc944373cd26d8f1518cf19d441291320d1c5e"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-models/giga_models/__init__.py",
+      "bytes": 22,
+      "sha256": "20c8e430ededc2143396e553a3c67aac4ec483ef54efdfcb18a31cb162ca0646"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-models/giga_models/sockets/__init__.py",
+      "bytes": 82,
+      "sha256": "459f282d05d8299cd4e47c3d2b100edae9632669da2861f8d79e2f54db577a6e"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-models/giga_models/sockets/client.py",
+      "bytes": 2502,
+      "sha256": "4812b0aee9072099e152b20a80de7ebebe7a7d787b4cf4882fd6847590b95b53"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-models/giga_models/sockets/server.py",
+      "bytes": 3393,
+      "sha256": "d2a2915f0cb7466a26e62e433543e1b2fc61723dbc0026327ecffcc9fc29f801"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-models/giga_models/utils/__init__.py",
+      "bytes": 63,
+      "sha256": "1e4fc2101600f1dbb46e94c655b682eb692c95166ffa674cca3274fb1084e740"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-models/giga_models/utils/paths.py",
+      "bytes": 1973,
+      "sha256": "e0f948ccab0fb8b3380b0405c07d4c54abaf5a2622b5dcdeda19d3d5b663e355"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-models/pyproject.toml",
+      "bytes": 94,
+      "sha256": "7f4d920bc75d4e2c9f5e73f3215b4a4bcc3f52f4f641de3a2a28d8b6b3d03b9f"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-models/requirements.txt",
+      "bytes": 177,
+      "sha256": "f3e9f2214db7b13212f59e298d49fcf3b8eb4953393298a476660cf38cf50b63"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-models/setup.cfg",
+      "bytes": 859,
+      "sha256": "bdd77158c4469b8f70cfd7b7a68094ff2a91a41d841b0b2bcd30ba578b3e7b20"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-models/setup.py",
+      "bytes": 4100,
+      "sha256": "760406a0761b502b4c990d7891c6c27df1cad8667a5b114ade239764a47aec34"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/.dockerignore",
+      "bytes": 65,
+      "sha256": "5e74977815ae3c6dcc9519a23bb4d4e2e31be3733414c950b97016a1b49372bf"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/.gitattributes",
+      "bytes": 66,
+      "sha256": "1a1dbe176bc233b499d35a57db7513f2941c99ab9759f177830c9149be99005b"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/.gitignore",
+      "bytes": 1366,
+      "sha256": "391dbb1b0f00474dea7b767ddefb2b4fdc4cee395cf8a977f036452dae6ed485"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/.pre-commit-config.yaml",
+      "bytes": 1187,
+      "sha256": "cc84e89a5cb31b9a6dfc7ea15529710a2f38e12950506114feb44ba6c2495cd2"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/CODE_OF_CONDUCT.md",
+      "bytes": 5462,
+      "sha256": "ba930222871f2303150738c479561c31d9d451f25c25e80b02622df93e843232"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/CONTRIBUTING.md",
+      "bytes": 5027,
+      "sha256": "51e59cab3c4abf2c2126d2478a1b22eadacd7d207697cd1e38857e0642eac9a6"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/MANIFEST.in",
+      "bytes": 166,
+      "sha256": "36b3b166c51353b7a9f258014030c8c4c92aa5ebbd7e2adb10fe6eeafa652722"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/README.md",
+      "bytes": 2734,
+      "sha256": "46c1e31f050cff36e0c6a7ff64341fc27d4400fd7459fd71c85baaecac66ba1a"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/__init__.py",
+      "bytes": 599,
+      "sha256": "111c95f7b4f8ca02ca1ac5d31ad5511e83d00a34d8d228a127b4a7625eec0ad9"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/configs/__init__.py",
+      "bytes": 40,
+      "sha256": "4b8a00b0e57c0e92961fc5680a78d497bc14e9fff0452ed247e5bfef4ace167a"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/configs/config.py",
+      "bytes": 7005,
+      "sha256": "3a960c353f3d19ad1f34d5f947ba89d71186a96838ebd0aedf9fa96d92d412a5"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/distributed/__init__.py",
+      "bytes": 122,
+      "sha256": "fd9308e80b67bd9df052eeb0543c00ebe2695100dad3bbf5eb12d5028d77cb15"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/distributed/accelerate_configs/config_ddp.json",
+      "bytes": 316,
+      "sha256": "4d39d52f25b71edccb80598b392aa82e97a08755d369315274b2c2907e3da89c"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/distributed/accelerate_configs/config_deepspeed_zero0.json",
+      "bytes": 466,
+      "sha256": "79462138ed4b5a5e2bc972c72eba30ef56cf4ac130b4f198f96565994d6cc7ef"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/distributed/accelerate_configs/config_deepspeed_zero2.json",
+      "bytes": 466,
+      "sha256": "91f05e5f858c1029e38315009cee672c9c18956c58d4d304a44beff6d9ff12ed"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/distributed/accelerate_configs/config_deepspeed_zero2_offload.json",
+      "bytes": 474,
+      "sha256": "5af543721c3571adf2d415ecee8147b396768d638482bff67089086eb9370a7f"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/distributed/accelerate_configs/config_deepspeed_zero3.json",
+      "bytes": 466,
+      "sha256": "5607792d81d4327e9d4d743c105929e87a8a2cab22908730f84f6ee39d6f0874"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/distributed/accelerate_configs/config_deepspeed_zero3_offload.json",
+      "bytes": 474,
+      "sha256": "d02ece93c038a3a417143ee217cd04a6399363a004c7f3da3d3dfb0e4ea8cbfc"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/distributed/accelerate_configs/zero0.json",
+      "bytes": 177,
+      "sha256": "f4129928b7b261d4c6261a6010a775d399dfe49fa03ecad36f1813a7c4a3a2c9"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/distributed/accelerate_configs/zero1.json",
+      "bytes": 177,
+      "sha256": "bb459cdb30f52e3992fbfa1b2a9878d1f3ab2d10355a6eb87e1862caf478a86c"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/distributed/accelerate_configs/zero2.json",
+      "bytes": 177,
+      "sha256": "d937d9fd330be42f5c35e562a02431754db580d04f9d9fbdb6bdd57ba56bfd62"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/distributed/accelerate_configs/zero2_offload.json",
+      "bytes": 279,
+      "sha256": "464d236f50f76b3a55373dc6f0f0367e0597ebe90ba303c74f7c87d16534b98f"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/distributed/accelerate_configs/zero3.json",
+      "bytes": 236,
+      "sha256": "d27b30b44706fa7fac0eec83a51e316cd0adbc717e2cd46f17d1a19cbcdb5991"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/distributed/accelerate_configs/zero3_offload.json",
+      "bytes": 436,
+      "sha256": "b2917eb902655ec14284a145508152ed6e8facd5714edbbda345a027f414e4b3"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/distributed/launch.py",
+      "bytes": 9948,
+      "sha256": "1be561e0e58cf131d7b76279093a303e93bb06dd91d5e175c1fd14b76a483f3b"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/distributed/run_task.py",
+      "bytes": 1674,
+      "sha256": "29d461f210ecd183c6997b5e89a5158b78c3e37632312bf2eed28f492bc49e77"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/distributed/ssh.py",
+      "bytes": 1422,
+      "sha256": "237f74d24eafe276f82b4cd15c81547fd3604df26451fdf83c3845b842865d2b"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/modules/__init__.py",
+      "bytes": 34,
+      "sha256": "67fbce5661d13b5cd2caea2733b3e2cc6d14427a9bd9fbbb0b6e6ce6c880d49c"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/modules/container.py",
+      "bytes": 7869,
+      "sha256": "f82f4df6e2eb3ed2b60092f0e36e94aa481557d82eb7abe40e49a5b983b13a3e"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/optimizers/__init__.py",
+      "bytes": 113,
+      "sha256": "48b8b9a13b462ed4e7df611274e635f574525ddae2190faa83835d58f5bbe5ef"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/optimizers/build.py",
+      "bytes": 964,
+      "sha256": "f19800fb962ec20c7088321c51f31cf9c859aadfe3b614ea6fd94e986e86f1c4"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/optimizers/came_8bit.py",
+      "bytes": 15004,
+      "sha256": "bea7df783d5d0aad3f3a172530defc3ef9b79bcaa2fd63cb74dd743f24d35f3e"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/optimizers/fused_adam.py",
+      "bytes": 17715,
+      "sha256": "8ee2fc13cdc110d0a644bd89929679cdbebe2a19a25d2a11c31d5e58e653f8f0"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/registry/__init__.py",
+      "bytes": 59,
+      "sha256": "169d3ba64c6e73a67778d69fff974bf1716eb26a85472fa4272d1b58244dab23"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/registry/registry.py",
+      "bytes": 3017,
+      "sha256": "d14ff78b45a22c876a74de4556ce5b794192bfb9e6353dd0c9a3388621e1c5a9"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/samplers/__init__.py",
+      "bytes": 100,
+      "sha256": "eca5b24337ab30d0f6583893b04f05549c166a780450b3d9b55de2f5a216cf86"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/samplers/build.py",
+      "bytes": 1031,
+      "sha256": "81810e8b4dc3e551a73efb303ebed1fa34b76481e2aa4d850f80f887964184e3"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/samplers/parallel_batch_sampler.py",
+      "bytes": 1218,
+      "sha256": "7fc16a1bec096c8bcaa61ad1df187f85002badf7f67e8fad312afb1490d4aa04"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/schedulers/__init__.py",
+      "bytes": 236,
+      "sha256": "379e6a10f8c2a2a08a582922ab3709c3153cb3c7dfbaa82b014c64b00a64df68"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/schedulers/build.py",
+      "bytes": 513,
+      "sha256": "5078cf69cf27078a1c33e2842ed97880aefbf80a9704c8492719ffdff92d3c0a"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/schedulers/schedulers.py",
+      "bytes": 7156,
+      "sha256": "9ffdcfad1d478e16b023d513ecd3d3e319e11f2039c9ea208a1e53481a162de7"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/strategies/__init__.py",
+      "bytes": 98,
+      "sha256": "54aeaeba131d0d093c40143cea2946d02887405155e38ec3e07a38eef65f633a"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/strategies/activation_checkpointing.py",
+      "bytes": 2347,
+      "sha256": "c70c4a967ef9a7a53f061fe87dfbee9b014e0331de6a5352b8e7143aa80dc4bb"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/strategies/ema.py",
+      "bytes": 7933,
+      "sha256": "209d48459e2fe33c3853bf6dc80ca3adacdc8e049be532ed1678baf436bca8d0"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/testers/__init__.py",
+      "bytes": 27,
+      "sha256": "628ceaf49d88b5d23b4a85c99d1204889ea82cfe85a63abd2569f02716276f01"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/testers/tester.py",
+      "bytes": 9527,
+      "sha256": "d6d6aeb5658aa5516e4d4094d6597abdf39bbfb27814a64bfd06dbf7734d2d6f"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/trainers/__init__.py",
+      "bytes": 29,
+      "sha256": "ff897dcc95a4d7863aa74da60a7b2ccd9985260fee8c7643547c6a59c6003bf8"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/trainers/trainer.py",
+      "bytes": 45281,
+      "sha256": "a52c0478ae29bbb4c302f2a7818260c46c7f6ac7daa3c374520b47bb03d99976"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/transforms/__init__.py",
+      "bytes": 47,
+      "sha256": "8ad4fde5e0ce82aa8933aa1c6a706d54d6a0e19812b113e264e90cc8650e0071"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/transforms/build.py",
+      "bytes": 564,
+      "sha256": "9645af538b360732cf8c4f35a08734eb4374c41900fd1affbf94d63d7de96522"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/utils/__init__.py",
+      "bytes": 278,
+      "sha256": "0c9ce8d626e7ff89201e5d0bcf1f7733604ac462f73d7d94a6e00177f465783f"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/utils/conversion.py",
+      "bytes": 2820,
+      "sha256": "fde258935c43c168d4ba3380579202e3df36bc379f240b97a181e94e477fc9ef"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/utils/env.py",
+      "bytes": 341,
+      "sha256": "7a34d5b997ba0aa3e761eb5d1db3d013c124f80dc4c4dd153928ea9c069ee89b"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/utils/logger.py",
+      "bytes": 1333,
+      "sha256": "54c8718b554e1d4e80aeeb55d5df53b6c9f025c061a067394430eba4bc68e888"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/giga_train/utils/utils.py",
+      "bytes": 5532,
+      "sha256": "cf61d1b35cae8ef765d4b748b60d5d2768e76146f913cacb0b35042d245f05af"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/pyproject.toml",
+      "bytes": 94,
+      "sha256": "7f4d920bc75d4e2c9f5e73f3215b4a4bcc3f52f4f641de3a2a28d8b6b3d03b9f"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/requirements.txt",
+      "bytes": 77,
+      "sha256": "f296a5be461c3b06b687dab476e7cd8ce78f5b366ccb0de2053b8d23559f4d38"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/setup.cfg",
+      "bytes": 858,
+      "sha256": "ffd3303b09085a3ecd338e51fcab3cf4ab2384a02d8fe22548b3311118ce60aa"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/giga-train/setup.py",
+      "bytes": 4066,
+      "sha256": "f32bff71deb861671a5c18d0e484623c462f8c5a8c1c423d5ec2440e17804671"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/__init__.py",
+      "bytes": 217,
+      "sha256": "bc4450e9e1949d1b16734ed08a4f8c3e1c9b6a2a100ff555308fdf1fd4e6ba9f"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/configs/__init__.py",
+      "bytes": 911,
+      "sha256": "b14a049a5dbb6e8eb7cbcb012bedb716bee24e81709a937d232b0d09e48f4554"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/configs/shared_config.py",
+      "bytes": 945,
+      "sha256": "3ae102e029d4d0e3436ebbaa9f8fd32c10e8468ae8be07facdca2e20ec1858fe"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/configs/wan_i2v_A14B.py",
+      "bytes": 1030,
+      "sha256": "1cddca2dd2976df3d08c602e437a8d1aec94b33b3cb4dea3187003dbe5195cd2"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/configs/wan_t2v_A14B.py",
+      "bytes": 1023,
+      "sha256": "a1f3a70472aece6d7a3cfe83ed39be829e957484db23069c13c7a3c35ac07a48"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/configs/wan_ti2v_5B.py",
+      "bytes": 891,
+      "sha256": "26d9e7b9c555eb0900b13751267a596556f869e7aee2d1572afc2a0a4a76f4c7"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/distributed/__init__.py",
+      "bytes": 73,
+      "sha256": "013ec40a0739296f1ba474036e5d46e06998f795daa0b7c3214773d885a3ab1a"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/distributed/fsdp.py",
+      "bytes": 1307,
+      "sha256": "b787312856a1f4da54648999c143d08c3dfa09be75be78e8c39fd21f55b823dd"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/distributed/sequence_parallel.py",
+      "bytes": 5189,
+      "sha256": "4f50898eff51efbfebf8709e2d2993fc87b2442c548753cd36e4e607cdd55e0a"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/distributed/ulysses.py",
+      "bytes": 1322,
+      "sha256": "0c9969ec8e99358fb79a224700853f89b52724c8dc2055f91972ace47f04a483"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/distributed/util.py",
+      "bytes": 1379,
+      "sha256": "b8925fdbdc0cf4409ba5760d92c66f1e329de40b1dad7f2011a7d37caad97b56"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/image2video.py",
+      "bytes": 16479,
+      "sha256": "53f4f302f7e9bc7bca2465abd3f7ff5f0e8fa909c7dc36bd0c49abb7918d5f68"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/modules/__init__.py",
+      "bytes": 498,
+      "sha256": "7bb54dcccf99bbdab4d5781519c8324629be898986427054a48285cc7faa316c"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/modules/attention.py",
+      "bytes": 5435,
+      "sha256": "23fe7c6f6e4065242d95e5e188cb2d1a16bd283f05dca7e7e878977158fcfdbc"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/modules/model.py",
+      "bytes": 22461,
+      "sha256": "01feaa3c7942fa85b9d0056d567c9793899fd841bbe26fcca8bde944868f1979"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/modules/t5.py",
+      "bytes": 16910,
+      "sha256": "8b0cebf3192c542f92a344255a06c203df3ba24160715899a055cc8de0cd930f"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/modules/tokenizers.py",
+      "bytes": 2431,
+      "sha256": "cf5b189c1ae017326efadab2fc6380ba223fa7a59d0be6464bd264db53c76934"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/modules/vae2_1.py",
+      "bytes": 23171,
+      "sha256": "d0dfe9eccd0cdbcb37ffde9887579be58f4c1bb6fc2dbb1b72e8916e170df180"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/modules/vae2_2.py",
+      "bytes": 31511,
+      "sha256": "e949e2c7b6fbda11caa2546c425992f193b3c05ff82544e269db5f11f687ebdd"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/text2video.py",
+      "bytes": 14679,
+      "sha256": "2f212e1f6d7ba4408a25998091b70ee35dde8bcaaeaedd3ba03d6cdab84dc683"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/textimage2video.py",
+      "bytes": 24031,
+      "sha256": "228f2fabf23014ed41ec6b8cd713d5be7371bb558501c71a62a0258b491a877b"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/utils/__init__.py",
+      "bytes": 402,
+      "sha256": "47b3d1e3f72006ac769d13b34f0575450eec7c1de1ef4f9837436a2057b51033"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/utils/fm.py",
+      "bytes": 6426,
+      "sha256": "9f1104a3e5ef1a371938a7ba10c63cb05cade9bffcefa15bab96fb83311ec904"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/utils/fm_solvers.py",
+      "bytes": 40142,
+      "sha256": "b870bdc7253593b75097896b2351e74f747f76d756f58f1b4b0008d6821ae811"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/utils/fm_solvers_unipc.py",
+      "bytes": 32558,
+      "sha256": "0dec8c7ed17f6f2049275c6848113314da6ccec1c8db5bdc89df43c05c6038d9"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/utils/prompt_extend.py",
+      "bytes": 19971,
+      "sha256": "d90503d4e526e1c899184b809221bd9ea487047de684e31589f2bb2720ca69b4"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/utils/qwen_vl_utils.py",
+      "bytes": 13060,
+      "sha256": "14275f4ca0c4664c37145da6bd8ffe4be7b7854377f6101e80171414397bdc98"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/utils/system_prompt.py",
+      "bytes": 20134,
+      "sha256": "6a42ee64ca850692e91a517b9d86ba649adc973370444746e5af5f3bde087612"
+    },
+    {
+      "path": "runtime/gigaworld-policy/third_party/wan/utils/utils.py",
+      "bytes": 4716,
+      "sha256": "54eff1f85bdd1180171babceb051433ed74efd40b4a04f9d6438b83817b1410e"
+    },
+    {
+      "path": "runtime/gigaworld-policy/world_action_model/__init__.py",
+      "bytes": 977,
+      "sha256": "96ed29b590e82d10fe8df7b4407e04b09785382254f3a2f71d08148d1d1c82e1"
+    },
+    {
+      "path": "runtime/gigaworld-policy/world_action_model/datasets/__init__.py",
+      "bytes": 51,
+      "sha256": "a5cd9273aa2cf9fae1c96bfd5d6c8c2f6e2ad98fe8f6ba29fcb718fdb5b9cca1"
+    },
+    {
+      "path": "runtime/gigaworld-policy/world_action_model/datasets/wam_lerobot_dataset.py",
+      "bytes": 12180,
+      "sha256": "969adfd7ea63ee8d50665f5b545359b2bd3175ad185b0ca8975db6964e8f0e09"
+    },
+    {
+      "path": "runtime/gigaworld-policy/world_action_model/lerobot_episode.py",
+      "bytes": 5094,
+      "sha256": "f2e0b53beb73635075a9120e78e4b664524fc061202e57d760c6144d4923ccf7"
+    },
+    {
+      "path": "runtime/gigaworld-policy/world_action_model/lerobot_schema.py",
+      "bytes": 3867,
+      "sha256": "d8b6531aaffa00d1a802e1baf2b7bfcc91277fdcafd095bc1648e291ce1453b3"
+    },
+    {
+      "path": "runtime/gigaworld-policy/world_action_model/models/__init__.py",
+      "bytes": 329,
+      "sha256": "817df55cf430e95309d7076ccae6b006cbf24a0fd82c42712ebdebf14bab6360"
+    },
+    {
+      "path": "runtime/gigaworld-policy/world_action_model/models/action_projectors.py",
+      "bytes": 4276,
+      "sha256": "59204ff375a2a93ed4ba0f19fb846cb95ca126bd8455569d2b7fc35ff7d6abbb"
+    },
+    {
+      "path": "runtime/gigaworld-policy/world_action_model/models/transformer_wa.py",
+      "bytes": 33876,
+      "sha256": "026466f2b2d41859efde4751d20625e3f39401577a476c10de41006a4bdf2caf"
+    },
+    {
+      "path": "runtime/gigaworld-policy/world_action_model/models/transformer_wa_casual.py",
+      "bytes": 60171,
+      "sha256": "b75ed7722cb5d5771b386d1e5220bf27793a4fb171bc60b0b97c84086da45e7a"
+    },
+    {
+      "path": "runtime/gigaworld-policy/world_action_model/models/transformer_wa_casual_mot.py",
+      "bytes": 65888,
+      "sha256": "5fd624b5215bb1f7af14154e9f3a9e7826f11b2eb036033ed56fdab71b6dccf9"
+    },
+    {
+      "path": "runtime/gigaworld-policy/world_action_model/temporal_ensemble.py",
+      "bytes": 2851,
+      "sha256": "ed08211d1344e20580a17a362d053e1458c5deea413a15d82f73ea03c4a680b1"
+    },
+    {
+      "path": "runtime/gigaworld-policy/world_action_model/trainer/__init__.py",
+      "bytes": 191,
+      "sha256": "72b4c55602ea7ed17620f2a738fc91422e27cf2169b7c861645755db80bcfade"
+    },
+    {
+      "path": "runtime/gigaworld-policy/world_action_model/trainer/wa_casual_trainer.py",
+      "bytes": 9485,
+      "sha256": "41dca0c78a9a0c85c3adf2e3882edf171f4e425dd30b7bbad01309aa41e541be"
+    },
+    {
+      "path": "runtime/gigaworld-policy/world_action_model/trainer/wa_casual_trainer_mot.py",
+      "bytes": 12523,
+      "sha256": "270c0708dae837278297590189f28c93b7920862de11e35cb33006815fe13e4c"
+    },
+    {
+      "path": "runtime/gigaworld-policy/world_action_model/trainer/wa_casual_trainer_pretrain.py",
+      "bytes": 6841,
+      "sha256": "1ddf12c2b51bb58df1aeeac712d92ea7e622503c0f6b878c772e12ea6f501b12"
+    },
+    {
+      "path": "runtime/gigaworld-policy/world_action_model/transforms/__init__.py",
+      "bytes": 112,
+      "sha256": "a6b681ff69c18cc6321886bdc883c4d4395a881643d035826a7ffa263a03b3a8"
+    },
+    {
+      "path": "runtime/gigaworld-policy/world_action_model/transforms/wa_transforms.py",
+      "bytes": 10850,
+      "sha256": "82e1ae2dcf52d2c3bc80390b58f89dfc1280eff50823a2119b280785038730af"
+    },
+    {
+      "path": "runtime/gigaworld-policy/world_action_model/transforms/wa_transforms_lerobot_pretrain.py",
+      "bytes": 17791,
+      "sha256": "28c3691c0f7d19c67e481d736d0ef4bfae097fb13886a6f735ec09418697cd16"
+    },
+    {
+      "path": "safety.py",
+      "bytes": 6480,
+      "sha256": "291bda08f92a0c756feac8e6882205f93c4faf92aae48cf159ffe36f27e480e4"
+    },
+    {
+      "path": "test_contract.py",
+      "bytes": 1836,
+      "sha256": "59604d9a6848b1ec5772daf3b55313e328c3ed8c8360f224f440e587f4e977cf"
+    },
+    {
+      "path": "test_deployment.py",
+      "bytes": 3499,
+      "sha256": "b9fd75fe6f4a30516df9fc78c22cca673e23a44f0cfe6b3f5c460cfded1a6d4f"
+    },
+    {
+      "path": "test_safety.py",
+      "bytes": 14070,
+      "sha256": "6fc1738c5ec472769deda09ea483008a594b4871e750c019b561eba4139f7a23"
+    },
+    {
+      "path": "config.json",
+      "bytes": 2428,
+      "sha256": "a96e84549d2b0bb5db676064b5be2401e4d38503e2f8c22896fd27650738f43e"
+    }
+  ]
+}

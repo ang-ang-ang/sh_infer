@@ -1,0 +1,4 @@
+# Offline configuration checks, fake-robot tests, and deployment tools.
+# Observed in the source workstation's Python 3.11 environment on 2026-11-18.
+numpy==2.4.6
+pillow==11.3.0

@@ -1,0 +1,39 @@
+test_action_boundary_clips_joint_and_gripper_values (sh_infer.test_contract.G2LayoutContractTests) ... ok
+test_model_action_becomes_grouped_native_action (sh_infer.test_contract.G2LayoutContractTests) ... ok
+test_native_feedback_becomes_interleaved_model_state (sh_infer.test_contract.G2LayoutContractTests) ... ok
+test_bad_thresholds_rejected (sh_infer.test_safety.DetectorTests) ... ok
+test_boundary_large_step_trips (sh_infer.test_safety.DetectorTests) ... ok
+test_feedback_jump_and_stale (sh_infer.test_safety.DetectorTests) ... ok
+test_nonfinite_rejected (sh_infer.test_safety.DetectorTests) ... ok
+test_normal_and_gripper_steps (sh_infer.test_safety.DetectorTests) ... ok
+test_preview_does_not_consume_history (sh_infer.test_safety.DetectorTests) ... ok
+test_reversal_across_chunks (sh_infer.test_safety.DetectorTests) ... ok
+test_right_joint_name_and_exact_threshold (sh_infer.test_safety.DetectorTests) ... ok
+test_default_live_entry_blocks_before_model_or_sdk (sh_infer.test_safety.IntegrationTests) ... ok
+test_hardware_pedal_assertion_is_checked (sh_infer.test_safety.IntegrationTests) ... ok
+test_inflight_send_timeout_does_not_race_stop (sh_infer.test_safety.IntegrationTests) ... ok
+{"cycle": 0, "timestamp_ns": 182240984000000, "inference_s": 0.06, "source_frame": 0, "first_editable_frame": 0, "discarded_prefix_steps": 0, "blended_steps": 0, "inserted_steps": 48, "clipped_values": 0, "raw_warning_events": 0, "rtc_warning_events": 0, "raw_stop_events": 0, "rtc_stop_events": 0}
+{"cycle": 1, "timestamp_ns": 182241125000000, "inference_s": 0.06, "source_frame": 1, "first_editable_frame": 2, "discarded_prefix_steps": 1, "blended_steps": 8, "inserted_steps": 47, "clipped_values": 0, "raw_warning_events": 0, "rtc_warning_events": 0, "raw_stop_events": 0, "rtc_stop_events": 0}
+Run evidence: C:\Users\11504\AppData\Local\Temp\tmpp8f8vjco\20261118_103154_732088
+test_main_lifecycle_and_evidence (sh_infer.test_safety.IntegrationTests) ... ok
+test_nonfinite_proposal_stops_existing_queue (sh_infer.test_safety.IntegrationTests) ... ok
+G2 停止未确认：请立即使用物理急停。 {'physical_estop_required': True, 'command_accepted': False}
+test_stop_failure_is_not_successful_completion (sh_infer.test_safety.IntegrationTests) ... ok
+test_expired_and_stale_rejected (sh_infer.test_safety.RTCTests) ... ok
+test_fusion_lowers_boundary (sh_infer.test_safety.RTCTests) ... ok
+test_same_time_overlap_and_expired_prefix (sh_infer.test_safety.RTCTests) ... ok
+test_smooth_interpolation_and_no_catch_up (sh_infer.test_safety.RTCTests) ... ok
+test_commands_continue_while_inference_waits (sh_infer.test_safety.ServoTests) ... ok
+test_feedback_fault_during_inference_stops (sh_infer.test_safety.ServoTests) ... ok
+test_rejected_chunk_never_sent_and_latches (sh_infer.test_safety.ServoTests) ... ok
+test_timeout_and_queue_exhaustion (sh_infer.test_safety.ServoTests) ... ok
+test_confirmed_api_called_once_and_output_latched (sh_infer.test_safety.StopAdapterTests) ... ok
+test_default_blocks_without_unknown_mode_call (sh_infer.test_safety.StopAdapterTests) ... ok
+test_error_false_none_not_accepted_as_zero (sh_infer.test_safety.StopAdapterTests) ... ok
+test_pending_status_rejects_even_with_verified_boolean (sh_infer.test_safety.StopAdapterTests) ... ok
+test_status_not_read_before_stop (sh_infer.test_safety.StopAdapterTests) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.876s
+
+OK

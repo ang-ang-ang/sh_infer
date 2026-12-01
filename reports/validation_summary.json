@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-18",
+  "unittest_tests": 30,
+  "unittest_result": "passed",
+  "asset_check": "passed",
+  "dry_run": "passed",
+  "source_parse_files": 13,
+  "physical_robot_tested": false,
+  "gpu_inference_rerun": false,
+  "live_execution_blocked": "Pending GDK/Python automatic E-stop API; official user manual confirms terminal software E-stop and physical E-stop, not API signature",
+  "emergency_stop_integration_status": "pending",
+  "manual_review": "https://agibot.com/DOCS/OS/g2-user-manual"
+}

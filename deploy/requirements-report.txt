@@ -1,0 +1,3 @@
+# Only required for regenerating the optional historical jitter report.
+-r requirements-offline.txt
+matplotlib==3.11.0

@@ -1,0 +1,90 @@
+{
+  "model": {
+    "project_root": "runtime/gigaworld-policy",
+    "checkpoint": "model_weights/sh_step20000/transformer",
+    "base_model": "model_weights/Wan2.2-TI2V-5B-Diffusers",
+    "norm_stats": "assets/norm_stats.json",
+    "data_path": "assets/data_contract",
+    "prompt": "Open the box using both arms",
+    "prompt_embedding": "assets/embedding.npy",
+    "device": "cuda:0",
+    "dtype": "bf16",
+    "denoising_steps": 10,
+    "seed": 42,
+    "compile_transformer": false
+  },
+  "robot": {
+    "manual_estop": true,
+    "ignore_chassis_pedal_fault": true,
+    "camera_types": {
+      "cam_high": "kHeadColor",
+      "cam_left_wrist": "kHandLeftColor",
+      "cam_right_wrist": "kHandRightColor"
+    },
+    "camera_timeout_ms": 1000.0,
+    "initial_status_timeout_s": 5.0,
+    "max_sensor_age_s": 0.5,
+    "max_sensor_skew_s": 0.1,
+    "servo_hz": 100.0,
+    "control_period_s": 0.02,
+    "action_hz": 20.0,
+    "action_horizon": 48,
+    "replan_steps": 8,
+    "sync_chunk_timeout_s": 30.0,
+    "tracking_error_check": false,
+    "max_tracking_error_rad": 0.3,
+    "tracking_error_duration_s": 0.3,
+    "tracking_error_min_samples": 5,
+    "gripper_open_rad": -0.785,
+    "gripper_closed_rad": 0.0,
+    "gripper_open_closedness": 0.0,
+    "gripper_closed_closedness": 1.0,
+    "rtc": {
+      "enabled": true,
+      "blend_steps": 8,
+      "method": "execution_overlap"
+    },
+    "jump_detection": {
+      "enabled": true,
+      "warn_step_deg": 5.0,
+      "estop_step_deg": 12.0,
+      "estop_boundary_step_deg": 12.0,
+      "reversal_step_deg": 2.0,
+      "reversal_count": 3,
+      "reversal_window": 5,
+      "include_grippers": false,
+      "feedback_step_deg": 12.0,
+      "feedback_max_speed_deg_s": 240.0,
+      "feedback_timeout_s": 0.5
+    },
+    "emergency_stop": {
+      "verified": false,
+      "verification_reference": "",
+      "sdk_method": null,
+      "sdk_args": [],
+      "success_return": 0,
+      "send_drain_timeout_s": 0.25,
+      "status": "pending",
+      "status_note": "待定：官方手册确认终端软件急停与物理急停，但未提供对应 GDK/Python API。",
+      "manual_reference": "https://agibot.com/DOCS/OS/g2-user-manual",
+      "manual_review": "docs/g2_manual_review.md"
+    },
+    "max_servo_gap_s": 0.25
+  },
+  "execution": {
+    "instruction": "Open the box using both arms",
+    "cycles": 0,
+    "log_dir": "runs"
+  },
+  "services": {
+    "model": {
+      "python": "/home/eigen02/miniconda3/envs/g2_infer/bin/python",
+      "port": 8765
+    },
+    "robot": {
+      "python": "/home/eigen02/miniconda3/envs/robot_control/bin/python",
+      "port": 8766,
+      "startup_timeout_s": 600
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "source_archive": "E:\\tencent\\xwechat_files\\wxid_fsnvn3hjqdaa21_eae1\\msg\\file\\2026-11\\python.zip",
+  "archive_sha256": "f0f3e439ef069450b8ceea0ce0b9ba2fe5c4e46c77ecb055136c4bd9bcb87502",
+  "purpose": "User-supplied SDK examples, reference only; never imported or executed by sh_infer",
+  "finding": "No verified dual-arm software emergency-stop call found; mode 0 is a feedback status label only",
+  "files": {
+    "move_chassis.py": "83fe6e4ce2ec585157e4612a95399eaa7e1e2b3cfcd40120130045a8b1571603",
+    "robot_demo.py": "8892000d216b5fe1b44dd9727def10d66bf9eb2dfe263ce00e6b9666d577b62f",
+    "servo_control.py": "a5e9b515b03709a8f97c16a9f5a101b9879489ef6877eaaa3f59f99572fecfd0"
+  }
+}

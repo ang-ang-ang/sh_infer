@@ -1,0 +1,17 @@
+# Install torch==2.7.1 and torchvision==0.22.1 from the cu126 index first.
+# Inference-only subset based on snapshot imports and observed versions.
+# This is not a cross-platform full dependency lock; validate on the target.
+-r requirements-offline.txt
+diffusers==0.36.0
+transformers==4.54.1
+accelerate==1.13.0
+huggingface-hub==0.34.3
+safetensors==0.5.2
+peft==0.17.1
+pandas==2.2.3
+scipy==1.17.1
+imageio==2.37.0
+ftfy==6.3.1
+regex==2024.11.6
+pyzmq==27.0.0
+einops==0.8.0

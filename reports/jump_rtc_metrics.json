@@ -1,0 +1,1279 @@
+{
+  "scope": {
+    "chunks": 26,
+    "targets": 514,
+    "duration_s": 25.7,
+    "joints": 14,
+    "source_replan_steps": 20,
+    "live_replan_steps": 8,
+    "inference_rerun": false,
+    "physical_robot_connected": false,
+    "actual_robot_stops": 0
+  },
+  "emergency_stop_integration": {
+    "status": "pending",
+    "verified": false,
+    "manual_reference": "https://agibot.com/DOCS/OS/g2-user-manual"
+  },
+  "thresholds": {
+    "enabled": true,
+    "warn_step_deg": 5.0,
+    "estop_step_deg": 12.0,
+    "estop_boundary_step_deg": 12.0,
+    "reversal_step_deg": 2.0,
+    "reversal_count": 3,
+    "reversal_window": 5,
+    "include_grippers": false,
+    "feedback_step_deg": 12.0,
+    "feedback_max_speed_deg_s": 240.0,
+    "feedback_timeout_s": 0.5
+  },
+  "provenance": {
+    "summary_path": "E:\\f1_robot_demo\\artifacts\\g2_replay\\runs\\20261110_143251_demo_v2\\summary.json",
+    "summary_sha256": "71835ea86e3a1b7426e058e4e97bab4774cc7ac68a6f920b4d8fd0ac2dc96a91",
+    "analysis_sha256": "605f8654c390527d2bafcefed8ea52b762ecea8bdd339ee53c6434e21eac899c",
+    "rtc_sha256": "20a61efd3ee857bcf8cf689cead77fbf7d0896a8e6b296acbd331807993a962b",
+    "config_sha256": "11e2e31efad0c5eeb631c3243470854de5605c5f799fe9b6b2da3b14dff67760"
+  },
+  "results": {
+    "raw_saved": {
+      "events_over_5deg": 72,
+      "timestamps_over_5deg": 32,
+      "boundary_events": 61,
+      "interior_events": 11,
+      "boundaries_flagged": 22,
+      "boundaries": 25,
+      "events_at_least_12deg": 8,
+      "max_step_deg": 46.66754754186809,
+      "p95_deg": 2.321892414004028,
+      "p99_deg": 4.966888822072959,
+      "reversals": {
+        "0.5": {
+          "all": 1147,
+          "interior": 984
+        },
+        "1.0": {
+          "all": 407,
+          "interior": 315
+        },
+        "2.0": {
+          "all": 59,
+          "interior": 42
+        }
+      }
+    },
+    "zero_no_blend": {
+      "events_over_5deg": 72,
+      "timestamps_over_5deg": 32,
+      "boundary_events": 61,
+      "interior_events": 11,
+      "boundaries_flagged": 22,
+      "boundaries": 25,
+      "events_at_least_12deg": 8,
+      "max_step_deg": 46.66754754186809,
+      "p95_deg": 2.321892414004028,
+      "p99_deg": 4.966888822072959,
+      "reversals": {
+        "0.5": {
+          "all": 1147,
+          "interior": 984
+        },
+        "1.0": {
+          "all": 407,
+          "interior": 315
+        },
+        "2.0": {
+          "all": 59,
+          "interior": 42
+        }
+      },
+      "first_would_stop": {
+        "request_cycle": 1,
+        "request_time_s": 1.0,
+        "stage": "preflight",
+        "event": {
+          "cycle": 1,
+          "step": 24,
+          "joint_index": 11,
+          "joint": "右臂 J4",
+          "previous_rad": -2.187340021133423,
+          "new_rad": -2.1303110122680664,
+          "delta_deg": 3.26752151779908,
+          "boundary": false,
+          "rule": "reversal_window",
+          "triggers_stop": true
+        }
+      },
+      "insertions": [
+        {
+          "source_frame": 0,
+          "first_editable_frame": 0,
+          "cycle": 0,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 21,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 20,
+          "first_editable_frame": 20,
+          "cycle": 1,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 62,
+          "stop_rule_events": 1
+        },
+        {
+          "source_frame": 40,
+          "first_editable_frame": 40,
+          "cycle": 2,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 11,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 60,
+          "first_editable_frame": 60,
+          "cycle": 3,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 21,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 80,
+          "first_editable_frame": 80,
+          "cycle": 4,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 63,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 100,
+          "first_editable_frame": 100,
+          "cycle": 5,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 95,
+          "stop_rule_events": 3
+        },
+        {
+          "source_frame": 120,
+          "first_editable_frame": 120,
+          "cycle": 6,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 41,
+          "stop_rule_events": 1
+        },
+        {
+          "source_frame": 140,
+          "first_editable_frame": 140,
+          "cycle": 7,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 63,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 160,
+          "first_editable_frame": 160,
+          "cycle": 8,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 42,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 180,
+          "first_editable_frame": 180,
+          "cycle": 9,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 1,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 200,
+          "first_editable_frame": 200,
+          "cycle": 10,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 0,
+          "stop_rule_events": 1
+        },
+        {
+          "source_frame": 220,
+          "first_editable_frame": 220,
+          "cycle": 11,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 1,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 240,
+          "first_editable_frame": 240,
+          "cycle": 12,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 18,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 260,
+          "first_editable_frame": 260,
+          "cycle": 13,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 3,
+          "stop_rule_events": 1
+        },
+        {
+          "source_frame": 280,
+          "first_editable_frame": 280,
+          "cycle": 14,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 0,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 300,
+          "first_editable_frame": 300,
+          "cycle": 15,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 3,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 320,
+          "first_editable_frame": 320,
+          "cycle": 16,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 1,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 340,
+          "first_editable_frame": 340,
+          "cycle": 17,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 3,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 360,
+          "first_editable_frame": 360,
+          "cycle": 18,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 3,
+          "stop_rule_events": 2
+        },
+        {
+          "source_frame": 380,
+          "first_editable_frame": 380,
+          "cycle": 19,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 0,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 400,
+          "first_editable_frame": 400,
+          "cycle": 20,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 1,
+          "stop_rule_events": 1
+        },
+        {
+          "source_frame": 420,
+          "first_editable_frame": 420,
+          "cycle": 21,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 0,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 440,
+          "first_editable_frame": 440,
+          "cycle": 22,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 3,
+          "stop_rule_events": 1
+        },
+        {
+          "source_frame": 460,
+          "first_editable_frame": 460,
+          "cycle": 23,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 1,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 480,
+          "first_editable_frame": 480,
+          "cycle": 24,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 30,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 500,
+          "first_editable_frame": 500,
+          "cycle": 25,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 69,
+          "stop_rule_events": 0
+        }
+      ],
+      "max_100hz_command_step_deg": 9.333509508373625,
+      "discarded_prefix_steps": 0,
+      "blended_steps": 0
+    },
+    "zero_rtc": {
+      "events_over_5deg": 20,
+      "timestamps_over_5deg": 19,
+      "boundary_events": 1,
+      "interior_events": 19,
+      "boundaries_flagged": 1,
+      "boundaries": 25,
+      "events_at_least_12deg": 0,
+      "max_step_deg": 9.28343602553042,
+      "p95_deg": 2.1959216105909127,
+      "p99_deg": 3.3570496566847416,
+      "reversals": {
+        "0.5": {
+          "all": 981,
+          "interior": 851
+        },
+        "1.0": {
+          "all": 321,
+          "interior": 264
+        },
+        "2.0": {
+          "all": 35,
+          "interior": 32
+        }
+      },
+      "first_would_stop": {
+        "request_cycle": 10,
+        "request_time_s": 10.0,
+        "stage": "preflight",
+        "event": {
+          "cycle": 10,
+          "step": 208,
+          "joint_index": 11,
+          "joint": "右臂 J4",
+          "previous_rad": -2.117621898651123,
+          "new_rad": -2.167189359664917,
+          "delta_deg": -2.840006317269642,
+          "boundary": false,
+          "rule": "reversal_window",
+          "triggers_stop": true
+        }
+      },
+      "insertions": [
+        {
+          "source_frame": 0,
+          "first_editable_frame": 0,
+          "cycle": 0,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 21,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 20,
+          "first_editable_frame": 20,
+          "cycle": 1,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 8,
+          "inserted_steps": 48,
+          "clipped_values": 62,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 40,
+          "first_editable_frame": 40,
+          "cycle": 2,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 8,
+          "inserted_steps": 48,
+          "clipped_values": 11,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 60,
+          "first_editable_frame": 60,
+          "cycle": 3,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 8,
+          "inserted_steps": 48,
+          "clipped_values": 21,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 80,
+          "first_editable_frame": 80,
+          "cycle": 4,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 8,
+          "inserted_steps": 48,
+          "clipped_values": 63,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 100,
+          "first_editable_frame": 100,
+          "cycle": 5,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 8,
+          "inserted_steps": 48,
+          "clipped_values": 95,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 120,
+          "first_editable_frame": 120,
+          "cycle": 6,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 8,
+          "inserted_steps": 48,
+          "clipped_values": 41,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 140,
+          "first_editable_frame": 140,
+          "cycle": 7,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 8,
+          "inserted_steps": 48,
+          "clipped_values": 63,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 160,
+          "first_editable_frame": 160,
+          "cycle": 8,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 8,
+          "inserted_steps": 48,
+          "clipped_values": 42,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 180,
+          "first_editable_frame": 180,
+          "cycle": 9,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 8,
+          "inserted_steps": 48,
+          "clipped_values": 1,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 200,
+          "first_editable_frame": 200,
+          "cycle": 10,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 8,
+          "inserted_steps": 48,
+          "clipped_values": 0,
+          "stop_rule_events": 1
+        },
+        {
+          "source_frame": 220,
+          "first_editable_frame": 220,
+          "cycle": 11,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 8,
+          "inserted_steps": 48,
+          "clipped_values": 1,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 240,
+          "first_editable_frame": 240,
+          "cycle": 12,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 8,
+          "inserted_steps": 48,
+          "clipped_values": 18,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 260,
+          "first_editable_frame": 260,
+          "cycle": 13,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 8,
+          "inserted_steps": 48,
+          "clipped_values": 3,
+          "stop_rule_events": 1
+        },
+        {
+          "source_frame": 280,
+          "first_editable_frame": 280,
+          "cycle": 14,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 8,
+          "inserted_steps": 48,
+          "clipped_values": 0,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 300,
+          "first_editable_frame": 300,
+          "cycle": 15,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 8,
+          "inserted_steps": 48,
+          "clipped_values": 3,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 320,
+          "first_editable_frame": 320,
+          "cycle": 16,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 8,
+          "inserted_steps": 48,
+          "clipped_values": 1,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 340,
+          "first_editable_frame": 340,
+          "cycle": 17,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 8,
+          "inserted_steps": 48,
+          "clipped_values": 3,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 360,
+          "first_editable_frame": 360,
+          "cycle": 18,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 8,
+          "inserted_steps": 48,
+          "clipped_values": 3,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 380,
+          "first_editable_frame": 380,
+          "cycle": 19,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 8,
+          "inserted_steps": 48,
+          "clipped_values": 0,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 400,
+          "first_editable_frame": 400,
+          "cycle": 20,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 8,
+          "inserted_steps": 48,
+          "clipped_values": 1,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 420,
+          "first_editable_frame": 420,
+          "cycle": 21,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 8,
+          "inserted_steps": 48,
+          "clipped_values": 0,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 440,
+          "first_editable_frame": 440,
+          "cycle": 22,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 8,
+          "inserted_steps": 48,
+          "clipped_values": 3,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 460,
+          "first_editable_frame": 460,
+          "cycle": 23,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 8,
+          "inserted_steps": 48,
+          "clipped_values": 1,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 480,
+          "first_editable_frame": 480,
+          "cycle": 24,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 8,
+          "inserted_steps": 48,
+          "clipped_values": 30,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 500,
+          "first_editable_frame": 500,
+          "cycle": 25,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 8,
+          "inserted_steps": 48,
+          "clipped_values": 69,
+          "stop_rule_events": 0
+        }
+      ],
+      "max_100hz_command_step_deg": 1.8566872051060868,
+      "discarded_prefix_steps": 0,
+      "blended_steps": 200
+    },
+    "delay_no_blend": {
+      "events_over_5deg": 79,
+      "timestamps_over_5deg": 33,
+      "boundary_events": 66,
+      "interior_events": 13,
+      "boundaries_flagged": 21,
+      "boundaries": 24,
+      "events_at_least_12deg": 15,
+      "max_step_deg": 36.373448424850885,
+      "p95_deg": 2.3886144829491314,
+      "p99_deg": 5.169045482636239,
+      "reversals": {
+        "0.5": {
+          "all": 1072,
+          "interior": 922
+        },
+        "1.0": {
+          "all": 338,
+          "interior": 286
+        },
+        "2.0": {
+          "all": 33,
+          "interior": 28
+        }
+      },
+      "first_would_stop": {
+        "request_cycle": 4,
+        "request_time_s": 4.74,
+        "stage": "preflight",
+        "event": {
+          "cycle": 4,
+          "step": 95,
+          "joint_index": 11,
+          "joint": "右臂 J4",
+          "previous_rad": -1.1397985219955444,
+          "new_rad": -1.3735264539718628,
+          "delta_deg": -13.39162405656384,
+          "boundary": true,
+          "rule": "boundary_step",
+          "triggers_stop": true
+        }
+      },
+      "insertions": [
+        {
+          "source_frame": 0,
+          "first_editable_frame": 0,
+          "cycle": 0,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 21,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 20,
+          "first_editable_frame": 35,
+          "cycle": 1,
+          "discarded_prefix_steps": 15,
+          "blended_steps": 0,
+          "inserted_steps": 33,
+          "clipped_values": 62,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 40,
+          "first_editable_frame": 55,
+          "cycle": 2,
+          "discarded_prefix_steps": 15,
+          "blended_steps": 0,
+          "inserted_steps": 33,
+          "clipped_values": 11,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 60,
+          "first_editable_frame": 75,
+          "cycle": 3,
+          "discarded_prefix_steps": 15,
+          "blended_steps": 0,
+          "inserted_steps": 33,
+          "clipped_values": 21,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 80,
+          "first_editable_frame": 95,
+          "cycle": 4,
+          "discarded_prefix_steps": 15,
+          "blended_steps": 0,
+          "inserted_steps": 33,
+          "clipped_values": 63,
+          "stop_rule_events": 1
+        },
+        {
+          "source_frame": 100,
+          "first_editable_frame": 115,
+          "cycle": 5,
+          "discarded_prefix_steps": 15,
+          "blended_steps": 0,
+          "inserted_steps": 33,
+          "clipped_values": 95,
+          "stop_rule_events": 4
+        },
+        {
+          "source_frame": 120,
+          "first_editable_frame": 136,
+          "cycle": 6,
+          "discarded_prefix_steps": 16,
+          "blended_steps": 0,
+          "inserted_steps": 32,
+          "clipped_values": 41,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 140,
+          "first_editable_frame": 155,
+          "cycle": 7,
+          "discarded_prefix_steps": 15,
+          "blended_steps": 0,
+          "inserted_steps": 33,
+          "clipped_values": 63,
+          "stop_rule_events": 2
+        },
+        {
+          "source_frame": 160,
+          "first_editable_frame": 175,
+          "cycle": 8,
+          "discarded_prefix_steps": 15,
+          "blended_steps": 0,
+          "inserted_steps": 33,
+          "clipped_values": 42,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 180,
+          "first_editable_frame": 196,
+          "cycle": 9,
+          "discarded_prefix_steps": 16,
+          "blended_steps": 0,
+          "inserted_steps": 32,
+          "clipped_values": 1,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 200,
+          "first_editable_frame": 215,
+          "cycle": 10,
+          "discarded_prefix_steps": 15,
+          "blended_steps": 0,
+          "inserted_steps": 33,
+          "clipped_values": 0,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 220,
+          "first_editable_frame": 235,
+          "cycle": 11,
+          "discarded_prefix_steps": 15,
+          "blended_steps": 0,
+          "inserted_steps": 33,
+          "clipped_values": 1,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 240,
+          "first_editable_frame": 255,
+          "cycle": 12,
+          "discarded_prefix_steps": 15,
+          "blended_steps": 0,
+          "inserted_steps": 33,
+          "clipped_values": 18,
+          "stop_rule_events": 3
+        },
+        {
+          "source_frame": 260,
+          "first_editable_frame": 276,
+          "cycle": 13,
+          "discarded_prefix_steps": 16,
+          "blended_steps": 0,
+          "inserted_steps": 32,
+          "clipped_values": 3,
+          "stop_rule_events": 1
+        },
+        {
+          "source_frame": 280,
+          "first_editable_frame": 297,
+          "cycle": 14,
+          "discarded_prefix_steps": 17,
+          "blended_steps": 0,
+          "inserted_steps": 31,
+          "clipped_values": 0,
+          "stop_rule_events": 1
+        },
+        {
+          "source_frame": 300,
+          "first_editable_frame": 316,
+          "cycle": 15,
+          "discarded_prefix_steps": 16,
+          "blended_steps": 0,
+          "inserted_steps": 32,
+          "clipped_values": 3,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 320,
+          "first_editable_frame": 336,
+          "cycle": 16,
+          "discarded_prefix_steps": 16,
+          "blended_steps": 0,
+          "inserted_steps": 32,
+          "clipped_values": 1,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 340,
+          "first_editable_frame": 356,
+          "cycle": 17,
+          "discarded_prefix_steps": 16,
+          "blended_steps": 0,
+          "inserted_steps": 32,
+          "clipped_values": 3,
+          "stop_rule_events": 3
+        },
+        {
+          "source_frame": 360,
+          "first_editable_frame": 375,
+          "cycle": 18,
+          "discarded_prefix_steps": 15,
+          "blended_steps": 0,
+          "inserted_steps": 33,
+          "clipped_values": 3,
+          "stop_rule_events": 1
+        },
+        {
+          "source_frame": 380,
+          "first_editable_frame": 396,
+          "cycle": 19,
+          "discarded_prefix_steps": 16,
+          "blended_steps": 0,
+          "inserted_steps": 32,
+          "clipped_values": 0,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 400,
+          "first_editable_frame": 416,
+          "cycle": 20,
+          "discarded_prefix_steps": 16,
+          "blended_steps": 0,
+          "inserted_steps": 32,
+          "clipped_values": 1,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 420,
+          "first_editable_frame": 436,
+          "cycle": 21,
+          "discarded_prefix_steps": 16,
+          "blended_steps": 0,
+          "inserted_steps": 32,
+          "clipped_values": 0,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 440,
+          "first_editable_frame": 456,
+          "cycle": 22,
+          "discarded_prefix_steps": 16,
+          "blended_steps": 0,
+          "inserted_steps": 32,
+          "clipped_values": 3,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 460,
+          "first_editable_frame": 478,
+          "cycle": 23,
+          "discarded_prefix_steps": 18,
+          "blended_steps": 0,
+          "inserted_steps": 30,
+          "clipped_values": 1,
+          "stop_rule_events": 1
+        },
+        {
+          "source_frame": 480,
+          "first_editable_frame": 497,
+          "cycle": 24,
+          "discarded_prefix_steps": 17,
+          "blended_steps": 0,
+          "inserted_steps": 31,
+          "clipped_values": 30,
+          "stop_rule_events": 0
+        }
+      ],
+      "max_100hz_command_step_deg": 7.274689684970182,
+      "discarded_prefix_steps": 377,
+      "blended_steps": 0
+    },
+    "delay_rtc": {
+      "events_over_5deg": 20,
+      "timestamps_over_5deg": 18,
+      "boundary_events": 1,
+      "interior_events": 19,
+      "boundaries_flagged": 1,
+      "boundaries": 24,
+      "events_at_least_12deg": 0,
+      "max_step_deg": 6.671280578437139,
+      "p95_deg": 2.0917473366512755,
+      "p99_deg": 3.556465978807107,
+      "reversals": {
+        "0.5": {
+          "all": 870,
+          "interior": 799
+        },
+        "1.0": {
+          "all": 228,
+          "interior": 207
+        },
+        "2.0": {
+          "all": 22,
+          "interior": 22
+        }
+      },
+      "first_would_stop": {
+        "request_cycle": 3,
+        "request_time_s": 3.71,
+        "stage": "preflight",
+        "event": {
+          "cycle": 3,
+          "step": 84,
+          "joint_index": 11,
+          "joint": "右臂 J4",
+          "previous_rad": -0.7389959096908569,
+          "new_rad": -0.7773705720901489,
+          "delta_deg": -2.1987061957188048,
+          "boundary": false,
+          "rule": "reversal_window",
+          "triggers_stop": true
+        }
+      },
+      "insertions": [
+        {
+          "source_frame": 0,
+          "first_editable_frame": 0,
+          "cycle": 0,
+          "discarded_prefix_steps": 0,
+          "blended_steps": 0,
+          "inserted_steps": 48,
+          "clipped_values": 21,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 20,
+          "first_editable_frame": 35,
+          "cycle": 1,
+          "discarded_prefix_steps": 15,
+          "blended_steps": 8,
+          "inserted_steps": 33,
+          "clipped_values": 62,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 40,
+          "first_editable_frame": 55,
+          "cycle": 2,
+          "discarded_prefix_steps": 15,
+          "blended_steps": 8,
+          "inserted_steps": 33,
+          "clipped_values": 11,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 60,
+          "first_editable_frame": 75,
+          "cycle": 3,
+          "discarded_prefix_steps": 15,
+          "blended_steps": 8,
+          "inserted_steps": 33,
+          "clipped_values": 21,
+          "stop_rule_events": 1
+        },
+        {
+          "source_frame": 80,
+          "first_editable_frame": 95,
+          "cycle": 4,
+          "discarded_prefix_steps": 15,
+          "blended_steps": 8,
+          "inserted_steps": 33,
+          "clipped_values": 63,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 100,
+          "first_editable_frame": 115,
+          "cycle": 5,
+          "discarded_prefix_steps": 15,
+          "blended_steps": 8,
+          "inserted_steps": 33,
+          "clipped_values": 95,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 120,
+          "first_editable_frame": 136,
+          "cycle": 6,
+          "discarded_prefix_steps": 16,
+          "blended_steps": 8,
+          "inserted_steps": 32,
+          "clipped_values": 41,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 140,
+          "first_editable_frame": 155,
+          "cycle": 7,
+          "discarded_prefix_steps": 15,
+          "blended_steps": 8,
+          "inserted_steps": 33,
+          "clipped_values": 63,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 160,
+          "first_editable_frame": 175,
+          "cycle": 8,
+          "discarded_prefix_steps": 15,
+          "blended_steps": 8,
+          "inserted_steps": 33,
+          "clipped_values": 42,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 180,
+          "first_editable_frame": 196,
+          "cycle": 9,
+          "discarded_prefix_steps": 16,
+          "blended_steps": 8,
+          "inserted_steps": 32,
+          "clipped_values": 1,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 200,
+          "first_editable_frame": 215,
+          "cycle": 10,
+          "discarded_prefix_steps": 15,
+          "blended_steps": 8,
+          "inserted_steps": 33,
+          "clipped_values": 0,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 220,
+          "first_editable_frame": 235,
+          "cycle": 11,
+          "discarded_prefix_steps": 15,
+          "blended_steps": 8,
+          "inserted_steps": 33,
+          "clipped_values": 1,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 240,
+          "first_editable_frame": 255,
+          "cycle": 12,
+          "discarded_prefix_steps": 15,
+          "blended_steps": 8,
+          "inserted_steps": 33,
+          "clipped_values": 18,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 260,
+          "first_editable_frame": 276,
+          "cycle": 13,
+          "discarded_prefix_steps": 16,
+          "blended_steps": 8,
+          "inserted_steps": 32,
+          "clipped_values": 3,
+          "stop_rule_events": 1
+        },
+        {
+          "source_frame": 280,
+          "first_editable_frame": 297,
+          "cycle": 14,
+          "discarded_prefix_steps": 17,
+          "blended_steps": 8,
+          "inserted_steps": 31,
+          "clipped_values": 0,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 300,
+          "first_editable_frame": 316,
+          "cycle": 15,
+          "discarded_prefix_steps": 16,
+          "blended_steps": 8,
+          "inserted_steps": 32,
+          "clipped_values": 3,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 320,
+          "first_editable_frame": 336,
+          "cycle": 16,
+          "discarded_prefix_steps": 16,
+          "blended_steps": 8,
+          "inserted_steps": 32,
+          "clipped_values": 1,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 340,
+          "first_editable_frame": 356,
+          "cycle": 17,
+          "discarded_prefix_steps": 16,
+          "blended_steps": 8,
+          "inserted_steps": 32,
+          "clipped_values": 3,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 360,
+          "first_editable_frame": 375,
+          "cycle": 18,
+          "discarded_prefix_steps": 15,
+          "blended_steps": 8,
+          "inserted_steps": 33,
+          "clipped_values": 3,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 380,
+          "first_editable_frame": 396,
+          "cycle": 19,
+          "discarded_prefix_steps": 16,
+          "blended_steps": 8,
+          "inserted_steps": 32,
+          "clipped_values": 0,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 400,
+          "first_editable_frame": 416,
+          "cycle": 20,
+          "discarded_prefix_steps": 16,
+          "blended_steps": 8,
+          "inserted_steps": 32,
+          "clipped_values": 1,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 420,
+          "first_editable_frame": 436,
+          "cycle": 21,
+          "discarded_prefix_steps": 16,
+          "blended_steps": 8,
+          "inserted_steps": 32,
+          "clipped_values": 0,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 440,
+          "first_editable_frame": 456,
+          "cycle": 22,
+          "discarded_prefix_steps": 16,
+          "blended_steps": 8,
+          "inserted_steps": 32,
+          "clipped_values": 3,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 460,
+          "first_editable_frame": 478,
+          "cycle": 23,
+          "discarded_prefix_steps": 18,
+          "blended_steps": 8,
+          "inserted_steps": 30,
+          "clipped_values": 1,
+          "stop_rule_events": 0
+        },
+        {
+          "source_frame": 480,
+          "first_editable_frame": 497,
+          "cycle": 24,
+          "discarded_prefix_steps": 17,
+          "blended_steps": 8,
+          "inserted_steps": 31,
+          "clipped_values": 30,
+          "stop_rule_events": 0
+        }
+      ],
+      "max_100hz_command_step_deg": 1.334256115687438,
+      "discarded_prefix_steps": 377,
+      "blended_steps": 192
+    }
+  },
+  "inputs_unchanged": true
+}
